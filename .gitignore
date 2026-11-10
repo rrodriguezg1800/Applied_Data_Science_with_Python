@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+eggs/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.virtual_documents/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local copies of source handouts and archives; not for public redistribution
+.local-source-materials/
+
+# Raw or generated challenge data: obtain from an authorized source
+/10-Industry-Challenge/input/*.csv
+/10-Industry-Challenge/output/*.csv
+/10-Industry-Challenge/HomeCredit_columns_description.xlsx
+/10-Industry-Challenge/*.zip
+
+# Raw capstone data: do not publish customer-level records
+/09-Capstone-Project/telecom/*.csv
