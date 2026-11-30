@@ -3,7 +3,7 @@
 <div align="center">
   <h2>Learn by exploring. Build by doing.</h2>
   <p>A practical, notebook-first path from Python fundamentals to data science and machine learning applications.</p>
-  <p>Created and maintained by <strong>Rodrigo Rodríguez Galindo</strong>.</p>
+  <p>Created and maintained by <strong>Rodrigo Rodriguez Galindo</strong>.</p>
   <p>
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10 or later">
     <img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white" alt="Jupyter notebooks">
