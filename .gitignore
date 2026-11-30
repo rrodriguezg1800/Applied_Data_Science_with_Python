@@ -37,10 +37,13 @@ Desktop.ini
 .local-source-materials/
 
 # Raw or generated challenge data: obtain from an authorized source
-/10-Industry-Challenge/input/*.csv
-/10-Industry-Challenge/output/*.csv
-/10-Industry-Challenge/HomeCredit_columns_description.xlsx
-/10-Industry-Challenge/*.zip
+/B-Industry-Challenge/input/*.csv
+/B-Industry-Challenge/output/*.csv
+/B-Industry-Challenge/HomeCredit_columns_description.xlsx
+/B-Industry-Challenge/*.zip
 
 # Raw capstone data: do not publish customer-level records
-/09-Capstone-Project/telecom/*.csv
+/A-Capstone-Project/telecom/*.csv
+
+# Generated quiz submissions: personal results, not course material
+/09-SQL-Fundamentals/submission.csv
