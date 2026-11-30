@@ -31,7 +31,7 @@ The notebooks include guided exercises and exploratory projects. Some exercises 
 
 ## Skills covered
 
-**Python** · **NumPy** · **pandas** · **Matplotlib** · **scikit-learn** · **Jupyter** · exploratory data analysis · data cleaning · visualization · supervised learning · model evaluation · feature engineering · marketing analytics · churn analysis · classification · reproducible analysis · responsible data handling
+**Python** · **NumPy** · **pandas** · **Matplotlib** · **scikit-learn** · **SQL** · **Jupyter** · exploratory data analysis · data cleaning · visualization · supervised learning · model evaluation · feature engineering · marketing analytics · churn analysis · classification · reproducible analysis · responsible data handling
 
 ## Learning roadmap
 
@@ -45,8 +45,9 @@ The notebooks include guided exercises and exploratory projects. Some exercises 
 | 06 | [Model Evaluation](./06-Model-Evaluation/) | Validation, metrics, and interpreting model performance |
 | 07 | [Feature Engineering](./07-Feature-Engineering/) | Transforming raw fields into useful model inputs |
 | 08 | [Business and Marketing Analytics](./08-Business-and-Marketing-Analytics/) | Applying analysis to customer and marketing questions |
-| 09 | [Capstone Project](./09-Capstone-Project/) | Telecom churn analysis and value-oriented retention planning |
-| 10 | [Industry Challenge](./10-Industry-Challenge/) | A Home Credit default-risk modeling exercise |
+| 09 | [SQL Fundamentals](./09-SQL-Fundamentals/) | Relational databases, filtering, aggregation, joins, and running SQL from Python |
+| A | [Capstone Project](./A-Capstone-Project/) | Telecom churn analysis and value-oriented retention planning |
+| B | [Industry Challenge](./B-Industry-Challenge/) | A Home Credit default-risk modeling exercise |
 
 ## Repository structure
 
@@ -76,11 +77,13 @@ Applied_Data_Science_with_Python/
 │   └── feature-engineering.ipynb
 ├── 08-Business-and-Marketing-Analytics/
 │   └── marketing-analytics.ipynb
-├── 09-Capstone-Project/
+├── 09-SQL-Fundamentals/
+│   └── sql-fundamentals.ipynb
+├── A-Capstone-Project/
 │   ├── README.md
 │   ├── dataset-overview.md
 │   └── telecom-churn-retention-analysis.ipynb
-└── 10-Industry-Challenge/
+└── B-Industry-Challenge/
     ├── README.md
     └── home-credit-risk-modeling.ipynb
 ```

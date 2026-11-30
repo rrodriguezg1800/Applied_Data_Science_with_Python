@@ -11,7 +11,7 @@ This notebook is an independent modeling exercise using a Home Credit default-ri
 The source files are not distributed or tracked by Git. If you are authorized to use the dataset, place the files at:
 
 ```text
-10-Industry-Challenge/
+B-Industry-Challenge/
 └── input/
     ├── train.csv
     ├── test.csv

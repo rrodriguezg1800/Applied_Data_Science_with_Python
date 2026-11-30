@@ -12,7 +12,7 @@ This project explores customer churn analysis and value-oriented retention plann
 The customer-level data files are not distributed or tracked by Git. If you are authorized to use them, place the files here:
 
 ```text
-09-Capstone-Project/
+A-Capstone-Project/
 └── telecom/
     ├── Client.csv
     └── Record.csv
